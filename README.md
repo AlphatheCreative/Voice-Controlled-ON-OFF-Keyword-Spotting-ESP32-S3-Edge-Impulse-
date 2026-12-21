@@ -1,4 +1,4 @@
-Voice-Controlled ON/OFF Keyword Spotting (ESP32-S3 + Edge Impulse)
+*Voice-Controlled ON/OFF Keyword Spotting (ESP32-S3 + Edge Impulse)*
 
 An offline voice-control system that recognises the spoken words "on" and "off" on an ESP32-S3 microcontroller. The recognised command switches the board's RGB LED, and a live dashboard on an Arduino Uno TFT display shows class probabilities, a scrolling spectrogram and an event log.
 
